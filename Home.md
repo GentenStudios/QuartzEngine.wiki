@@ -1,4 +1,4 @@
-# Welcome to the Project-Pheonix wiki!
+# Welcome to the Quartz Engine wiki!
 
 ## Introduction
 Quartz engine is designed to create games with a unique approach to adding content. Quartz will provide light weight, generic game functionality through an API. The primary feature of Quartz is its scripting functionality, allowing engines to be built so game creators can create a game using only scripts while the back end heavy lifting is hard coded in C++. The library also provides other generic functionality needed for a game. 
