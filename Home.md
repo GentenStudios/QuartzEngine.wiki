@@ -14,3 +14,5 @@ Quartz will provide an API that engines can use to implement rendering.
 The library will provide an API that engines can use to implement networking capabilities. This should handle authentication and sending protocols while the specific engine. 
 ### Logging
 The engine will provide basic logging functionality.
+### GUI
+Currently we will implement ImGUI but a in house solution may be a part of our future plans.
