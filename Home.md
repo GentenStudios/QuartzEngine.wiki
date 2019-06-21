@@ -5,7 +5,7 @@ Quartz engine is designed to create games with a unique approach to adding conte
 
 This will be what genre specific engines (voxel sandbox, first person shooter, adventure) are built on.
 
-Our first project is coded [Project Phoenix](Project Phoenix) and is centered around voxels. This is what we will use to test Quartz during its initial development.
+Our first project is coded [Project Phoenix](https://github.com/GentenStudios/quartz-engine/wiki/Project-Phoenix) and is centered around voxels. This is what we will use to test Quartz during its initial development.
 ## Components
 These components make up the features of Quartz
 ### Lua Scripting
