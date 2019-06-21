@@ -4,6 +4,8 @@
 Quartz engine is designed to create games with a unique approach to adding content. Quartz will provide light weight, generic game functionality through an API. The primary feature of Quartz is its scripting functionality, allowing engines to be built so game creators can create a game using only scripts while the back end heavy lifting is hard coded in C++. The library also provides other generic functionality needed for a game. 
 
 This will be what genre specific engines (voxel sandbox, first person shooter, adventure) are built on.
+
+Our first project is coded [Project Phoenix](Project Phoenix) and is centered around voxels. This is what we will use to test Quartz during its initial development.
 ## Components
 These components make up the features of Quartz
 ### Lua Scripting
