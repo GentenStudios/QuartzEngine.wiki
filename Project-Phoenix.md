@@ -5,7 +5,7 @@ Feel free to request comment access to make suggestions throughout these documen
 
 # Description
 
-We aim to create a voxel game engine that can be used to create games/content using the Lua scripting language. Games are coded entirely in Lua using an API for adding content while the engine handles the process of running the resulting Lua code as a game. Our first project that will be developed alongside the engine is a voxel engine.
+We aim to create a voxel game engine that can be used to create content, such as mods and games using the Lua scripting language. Games are coded entirely in Lua using an API for adding content while the engine handles the process of running the resulting Lua code as a game. Our first project that will be developed alongside the engine is a voxel engine.
 # Components
 The first project is the core engine (Quartz Engine), this contains all non-voxel (/non-game specific) code and will be designed to be reusable for creating additional games with a similar goal of content being added through scripts such as a first-person shooter. This provides rendering, content loading, executing plugins and similar modules through our Lua API, networking, and more.
 
