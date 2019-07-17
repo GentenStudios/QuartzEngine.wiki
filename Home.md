@@ -1,7 +1,7 @@
 # Welcome to the Quartz Engine wiki!
 
 ## Introduction
-Quartz Engine is designed to aid the creation of games with a unique approach to adding content. Quartz will provide lightweight, generic game functionality through an API. The primary feature of Quartz is its scripting functionality, allowing engines to be built so game creators can create a game using only scripts while the heavylifting is driven in C++. The engine may also provide other useful tools to help someone creating a game.
+Quartz Engine is designed to aid the creation of games with a unique approach to adding content. Quartz will provide lightweight, generic game functionality through an API. The primary feature of Quartz is its scripting functionality, allowing engines to be built so game creators can create a game using only scripts while the heavy lifting is driven in C++. The engine may also provide other useful tools to help someone creating a game.
 
 This will be what genre specific engines (voxel sandbox, first person shooter, adventure) are built on.
 
