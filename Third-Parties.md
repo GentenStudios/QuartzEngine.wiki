@@ -1,6 +1,6 @@
 # This is a list of all third parties and information regarding them as outlined [here](https://github.com/GentenStudios/Genten/wiki/Third-party-requirements)
 
-##Glad
+## Glad
 Home Page:
 ### What's the impact if this disappears?
 Critical, High, Medium, Low, Non-existant
